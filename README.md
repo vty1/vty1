@@ -1,41 +1,31 @@
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2F81F7&vCenter=true&width=650&lines=Hi+there+%F0%9F%A4%99+my+name+is+sebastian;Let+it+ride" alt="Hi there 🤙 my name is sebastian | Let it ride" /></a>
+<h1 align="center">Sebastián Castellanos</h1>
+<p align="center"><b>Backend & Full-Stack Developer</b> · Java · Spring Boot · JavaScript · AWS</p>
 
-<img align="right" width="250" src="sonic-freaky.gif" alt="gif" />
-
-### 
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,nodejs,docker,linux,vscode&perline=10" alt="Tech stack" />
+<p align="center">
+  <a href="https://github.com/vty1?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=flat&logo=github" alt="Repositories" /></a>
+  <img src="https://img.shields.io/badge/Open_to-Remote_work-2F81F7?style=flat" alt="Open to remote work" />
 </p>
 
-### 🚧 
+---
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,visualstudio,idea,cpp&perline=10" alt="Coming soon" />
+### About me
+
+- Software development student building backend services and web apps end to end.
+- I work mainly with **Java / Spring Boot** APIs, **JWT** auth and SQL databases, plus plain **HTML/CSS/JS** and **Astro** frontends.
+- I deploy on **AWS** (EC2, Cognito, IAM) with **Docker** and Linux.
+- Currently learning: system design, Rust and networking/security.
+
+### Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,js,ts,html,css,kotlin,py&perline=8" alt="Languages and frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,docker,aws,linux,git,idea,vscode&perline=8" alt="Tools and platforms" />
 </p>
 
-<br clear="right" />
-
-
+### Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sebastiancastellanos3/sebastiancastellanos3/output/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sebastiancastellanos3/sebastiancastellanos3/output/pacman-contribution-graph.svg" />
-  <img alt="Pac-Man eating my contributions" src="https://raw.githubusercontent.com/sebastiancastellanos3/sebastiancastellanos3/output/pacman-contribution-graph.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vty1/vty1/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vty1/vty1/output/pacman-contribution-graph.svg" />
+  <img alt="Contribution graph" src="https://raw.githubusercontent.com/vty1/vty1/output/pacman-contribution-graph.svg" />
 </picture>
-
-
-<!--
-**sebastiancastellanos3/sebastiancastellanos3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
